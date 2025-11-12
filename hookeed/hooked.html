@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="style.css">
+<html>
+<body>
+  
+
+<h2>Hooking</h2>
+<fieldset>
+<legend>Megrendelő</legend>
+<form action="" method="get">
+  <label for="fname">Vezetéknév:</label>
+  <input type="text" id="fname" name="fname" maxlength=20 placeholder="Családi neve">
+  <label for="fname">Keresztnév:</label>
+  <input type="text" id="name" name="name" placeholder="Keresztneve">
+</form>
+
+<form action="" method="get">
+    <label for="fname">Neme:</label>
+   <input type="radio" id="gender" name="gender" value="Férfi">
+  <label for="gender">Férfi</label>
+  <input type="radio" id="gender" name="gender" value="Nő">
+  <label for="gender">Nő</label><br>
+</form>
+</fieldset>
+
+<fieldset>
+<legend>Foglalás</legend>
+<form action="" method="get">
+    <label for="birthday">Érkezés dátuma:</label>
+  <input type="date" id="arrivedate" name="arrivedate">
+</form>
+
+<form action="" method="get">
+  <label for="vol">Éjszakák száma:</label>
+  <input type="range" id="nights" name="nights" min="1" max="7">
+</form>
+
+<form action="" method="get">
+  <label for="cars">Étkezés:</label>
+  <select id="cafateria" name="cafateria">
+    <option value="nincs">Nincs</option>
+    <option value="reggeli" selected>Reggeli</option >
+    <option value="felpanzio">Félpanzió</option>
+    <option value="teljes">Teljes ellátás</option>
+  </select>
+</form>
+
+<form action="" method="get">
+    <label for="cars">Szolgáltatások:</label>
+  <input type="checkbox" id="tfer" name="sz1" value="transzfer">
+  <label for="tfer">Transzfer</label>
+  <input type="checkbox" id="arrive" name="szol2" value="keseierkezes">
+  <label for="vehicle2">Kései érkezés</label>
+   <input type="checkbox" id="leave" name="szol3" value="koraitavozas">
+  <label for="vehicle2">Korai távozás</label>
+</form> 
+</fieldset>
+<input type="submit" value="Elküld">
+
+
+
+
+</body>
+</html>
